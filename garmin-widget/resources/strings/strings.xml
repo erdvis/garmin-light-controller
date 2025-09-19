@@ -1,0 +1,9 @@
+<strings>
+    <string id="AppName">Light Controller</string>
+    <string id="LightsOn">Lights ON</string>
+    <string id="LightsOff">Lights OFF</string>
+    <string id="Loading">Loading...</string>
+    <string id="Error">Error</string>
+    <string id="ToggleInstruction">Press SELECT to toggle</string>
+    <string id="MenuInstruction">Press MENU to refresh</string>
+</strings>

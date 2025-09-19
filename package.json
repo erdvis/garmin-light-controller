@@ -1,0 +1,22 @@
+{
+    "name": "garmin-light-controller-project",
+    "version": "1.0.0",
+    "description": "Garmin Fenix 6X Pro widget to control LED Vanced Plus lights via Google Home",
+    "main": "bridge-service/server.js",
+    "scripts": {
+        "install-deps": "cd bridge-service && npm install",
+        "start": "cd bridge-service && npm start",
+        "dev": "cd bridge-service && npm run dev",
+        "test-bridge": "node bridge-service/test-endpoints.js"
+    },
+    "keywords": [
+        "garmin",
+        "fenix6xpro", 
+        "smart-home",
+        "google-home",
+        "led-vanced-plus",
+        "connect-iq"
+    ],
+    "author": "Your Name",
+    "license": "MIT"
+}
